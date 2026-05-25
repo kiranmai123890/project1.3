@@ -1,0 +1,82 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI;
+}
+
+body{
+  background:#d9d8f5;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:20px;
+  color:#444;
+}
+
+.searchBar{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.searchBar input{
+  flex:1;
+  padding:15px;
+  border:none;
+  border-radius:15px;
+}
+
+.searchBar button{
+  background:#4f7cff;
+  color:white;
+  border:none;
+  padding:15px 25px;
+  border-radius:15px;
+  cursor:pointer;
+}
+
+.currentCard{
+  background:#3f4155;
+  color:white;
+  border-radius:25px;
+  padding:30px;
+  margin-bottom:20px;
+}
+
+.currentCard h1{
+  font-size:60px;
+}
+
+.forecastGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.forecastCard{
+  background:#4f7cff;
+  color:white;
+  text-align:center;
+  padding:20px;
+  border-radius:20px;
+}
+
+.chartBox{
+  background:white;
+  padding:20px;
+  border-radius:20px;
+}
+
+.loader{
+  text-align:center;
+  padding:20px;
+}
